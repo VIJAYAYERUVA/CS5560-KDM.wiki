@@ -44,10 +44,10 @@ _[(disorders,overlap in,risk factors for substance use,0.4489748241314442), (ove
 
 **Example:**
 
-_may:Apr,April,Aug,August,Crataegus aestivalis,Crataegus apiifolia,Crataegus biltmoreana,Crataegus calpodendron,Crataegus coccinea,Crataegus coccinea mollis_
+> _may:Apr,April,Aug,August,Crataegus aestivalis,Crataegus apiifolia,Crataegus biltmoreana,Crataegus calpodendron,Crataegus coccinea,Crataegus coccinea mollis_
+
 _risk:campaign,cause,chance,conditional probability,contingent probability,crapshoot,cross section,crusade,danger,drive_
+
 _substance:acculturation,acknowledgement,acknowledgment,activator,adulterant,adulterator,agent,allergen,anomalous communication,antigen_
-
-
 
 ![Dataset](https://github.com/VIJAYAYERUVA/CS5560-KDM/blob/master/ICPS/ICP3/Documentation/WordNet.jpg)
