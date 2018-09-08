@@ -40,7 +40,7 @@ _[(disorders,overlap in,risk factors for substance use,0.4489748241314442), (ove
 
 4. Most of the WordNet’s relations connect words from the same part of speech (POS).
 
-5. Most of the synonyms are appropriate (example: risk), however few of them are inappropriate (example: may).
+5. Most of the synonyms are appropriate (**example: risk**), however few of them are inappropriate (**example: may**).
 
 **Example:**
 
