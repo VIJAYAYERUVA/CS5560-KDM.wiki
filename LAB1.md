@@ -43,7 +43,7 @@ _The sexual behaviors of 15- to 24-year-olds increase the risk of this populatio
 
 **Code snippet to count the no of words in the given abstracts that are verified by WordNet:**
 
-![Abstracts](https://github.com/VIJAYAYERUVA/CS5560-KDM/blob/master/LABS/LAB1/Documentation/LAB4.JPG)
+![Abstracts](https://github.com/VIJAYAYERUVA/CS5560-KDM/blob/master/LABS/LAB1/Documentation/LAB4.jpg)
 
 **Code snippet to count the no of words in the given abstracts that are verified by Bioportal API:**
 
@@ -53,11 +53,11 @@ _API Key:_
 
 _Adding Labels to output file whenever the term is available in the Bioportal API:_
 
-![Abstracts](https://github.com/VIJAYAYERUVA/CS5560-KDM/blob/master/LABS/LAB1/Documentation/LAB6.JPG)
+![Abstracts](https://github.com/VIJAYAYERUVA/CS5560-KDM/blob/master/LABS/LAB1/Documentation/LAB6.jpg)
 
 **Output:**
 
-![Abstracts](https://github.com/VIJAYAYERUVA/CS5560-KDM/blob/master/LABS/LAB1/Documentation/LAB7.JPG)
+![Abstracts](https://github.com/VIJAYAYERUVA/CS5560-KDM/blob/master/LABS/LAB1/Documentation/LAB7.jpg)
 
 **Challenges Faced:**
 
@@ -107,8 +107,8 @@ _Most of the times Bioportal API thrown an error ‘FileNotFoundException’, as
 
 **Code snippet to count the no of Nouns and Verbs in POS tagging & PERSON and LOCATION in NER tagging:**
 
-![Abstracts](https://github.com/VIJAYAYERUVA/CS5560-KDM/blob/master/LABS/LAB1/Documentation/LAB10.JPG)
+![Abstracts](https://github.com/VIJAYAYERUVA/CS5560-KDM/blob/master/LABS/LAB1/Documentation/LAB10.jpg)
 
 **Code snippet to count the no of triplets:**
 
-![Abstracts](https://github.com/VIJAYAYERUVA/CS5560-KDM/blob/master/LABS/LAB1/Documentation/LAB11.JPG)
+![Abstracts](https://github.com/VIJAYAYERUVA/CS5560-KDM/blob/master/LABS/LAB1/Documentation/LAB11.jpg)
