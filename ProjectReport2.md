@@ -13,6 +13,6 @@
 
 Collected the 20 unique PubMed abstracts along with the titles related to Drug Abuse. Collected the data using two keywords 'drug abuse', 'drug addiction' and 'substance abuse' with the help of given code (Retrive_abstract)
 
-Note: With 50 abstracts, my system is hanging, that's why included only 20 abstracts for the experiment
+**Note:** With 50 abstracts, my system is hanging, that's why included only 20 abstracts for the experiment
 
 [Link to source code](https://github.com/VIJAYAYERUVA/CS5560-KDM/tree/master/PROJECT/Project2/SourceCode)
