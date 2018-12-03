@@ -1,1 +1,3 @@
-NA
+## ICP12
+
+![ICP12](https://github.com/VIJAYAYERUVA/CS5560-KDM/blob/master/ICPS/ICP12/ICP12.JPG)
